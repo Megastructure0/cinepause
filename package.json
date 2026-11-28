@@ -1,0 +1,20 @@
+{
+  "name": "cinepause",
+  "version": "1.0.0",
+  "description": "幕间 Cinepause - 深色影院风移动端影视播放器（uni-app + uView）",
+  "main": "main.js",
+  "dependencies": {
+    "fast-xml-parser": "^3.17.4",
+    "uni-ajax": "^2.1.8",
+    "uview-ui": "^1.8.1"
+  },
+  "devDependencies": {},
+  "scripts": {},
+  "keywords": [
+    "uni-app",
+    "video-player",
+    "cinepause"
+  ],
+  "author": "Arctic",
+  "license": "MIT"
+}

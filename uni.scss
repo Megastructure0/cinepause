@@ -1,0 +1,32 @@
+/**
+ * 幕间 Cinepause - 设计变量
+ * 本文件会被自动注入到每个 <style lang="scss"> 中，可直接使用这些变量
+ */
+@import 'uview-ui/theme.scss';
+
+/* ---------- 画布与表面 ---------- */
+$cp-bg: #0a0b0e; // 近黑底色
+$cp-bg-soft: #101218; // 次级底色
+$cp-surface: #15171e; // 卡片表面
+$cp-surface-2: #1c1f27; // 浮起表面
+$cp-line: rgba(244, 240, 230, 0.07); // 发丝分隔线
+
+/* ---------- 文字 ---------- */
+$cp-text: #f4f0e6; // 暖白
+$cp-text-2: #a5a8b3; // 次级
+$cp-text-3: #71757f; // 三级
+
+/* ---------- 强调色（琥珀金） ---------- */
+$cp-gold: #e8b44f;
+$cp-gold-light: #f3cd7a;
+$cp-gold-deep: #b98a2e;
+$cp-gold-soft: rgba(232, 180, 79, 0.12);
+$cp-gold-line: rgba(232, 180, 79, 0.35);
+
+/* ---------- 功能色 ---------- */
+$cp-danger: #ff6b6b;
+$cp-success: #5ecb8f;
+
+/* ---------- 圆角 ---------- */
+$cp-radius: 22rpx;
+$cp-radius-lg: 40rpx;

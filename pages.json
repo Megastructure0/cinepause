@@ -1,0 +1,67 @@
+{
+  "easycom": {
+    "^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+  },
+  "pages": [
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "幕间"
+      }
+    },
+    {
+      "path": "pages/star/star",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "收藏"
+      }
+    },
+    {
+      "path": "pages/me/me",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/detail/detail",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "详情"
+      }
+    },
+    {
+      "path": "pages/play/play",
+      "style": {
+        "navigationBarTitleText": "播放",
+        "navigationBarBackgroundColor": "#0A0B0E",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/history/history",
+      "style": {
+        "navigationBarTitleText": "播放记录",
+        "navigationBarBackgroundColor": "#0A0B0E",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/site/site",
+      "style": {
+        "navigationBarTitleText": "视频源",
+        "navigationBarBackgroundColor": "#0A0B0E",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "幕间 Cinepause",
+    "navigationBarBackgroundColor": "#0A0B0E",
+    "backgroundColor": "#0A0B0E",
+    "backgroundColorTop": "#0A0B0E",
+    "backgroundColorBottom": "#0A0B0E"
+  }
+}
